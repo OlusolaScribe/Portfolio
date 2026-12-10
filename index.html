@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OlusolaScribe Portfolio</title>
+  <meta name="description" content="Frontend web developer open to junior roles and freelance projects. Responsive, accessible interfaces with PHP and SQL Server fundamentals.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ========== NAVBAR ========== -->
+  <header class="nav">
+    <div class="container nav__inner">
+      <a href="#top" class="logo" aria-label="Home">S.O.A</a> 
+      <button class="nav__toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="navMenu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav__menu" id="navMenu">
+        <a href="#projects">Projects</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+        <a href="#contact" class="btn btn--primary btn--sm">Hire Me</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- ========== HERO ========== -->
+    <section class="hero">
+      <div class="container">
+        <img src="images/profile.jpg" alt="Portrait of me" class="avatar" width="120" height="120">
+        <span class="pill"><span class="dot"></span>Open to Junior Roles &amp; Freelance Projects</span>
+        <h1>Frontend Web Developer crafting responsive, user-focused web experiences.</h1>
+        <p class="lead">I build clean, accessible interfaces backed by solid database and server-side fundamentals—turning ideas into fast, functional websites.</p>
+        <div class="hero__cta">
+          <a href="#projects" class="btn btn--primary">Explore My Work</a>
+          <button class="btn btn--ghost" id="copyEmail" data-email="hello@yourname.dev">Copy Email</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== PROJECTS ========== -->
+    <section class="section" id="projects">
+      <div class="container">
+        <p class="tag mono reveal">01 / Projects</p>
+        <h2 class="reveal">Featured projects</h2>
+
+        <!-- Filter tabs: data-filter must match card data-category values -->
+        <div class="filters reveal" role="tablist" aria-label="Filter projects">
+          <button class="filter is-active" data-filter="all">All</button>
+          <button class="filter" data-filter="web-apps">Web Apps</button>
+          <button class="filter" data-filter="in-progress">In Progress</button>
+          <button class="filter" data-filter="static">Static Design</button>
+        </div>
+
+        <div class="grid">
+          <!-- Card 1: a card can belong to several categories (space-separated) -->
+          <article class="card project reveal" data-category="web-apps in-progress">
+            <div class="project__top">
+              <h3>NGO Web Platform &amp; Admin Dashboard</h3>
+              <span class="status status--wip">In Progress</span>
+            </div>
+            <p>A responsive, dynamic website built for a non-profit organization. Features secure image and document upload capabilities alongside a custom administrative panel for managing content and public resources.</p>
+            <ul class="tags">
+              <li>HTML5</li><li>CSS3</li><li>PHP</li><li>SQL Server</li><li>JavaScript</li>
+            </ul>
+            <div class="links">
+              <a href="#" class="link">Preview Progress</a>
+              <a href="#" class="link">GitHub Repo</a>
+            </div>
+          </article>
+
+          <!-- Card 2 -->
+          <article class="card project reveal" data-category="web-apps">
+            <div class="project__top">
+              <h3>CryptoVault — Web Wallet Prototype</h3>
+            </div>
+            <p>An interactive cryptocurrency wallet web application prototype featuring a functional user authentication and login flow, clean asset balance views, and responsive dashboard UI.</p>
+            <ul class="tags">
+              <li>TypeScript</li><li>HTML5</li><li>CSS3</li><li>UI/UX</li>
+            </ul>
+            <div class="links">
+              <a href="#" class="link">Live Demo</a>
+              <a href="#" class="link">Source Code</a>
+            </div>
+          </article>
+
+          <!-- Card 3 -->
+          <article class="card project reveal" data-category="static">
+            <div class="project__top">
+              <h3>Wanderlust — Editorial Travel Blog</h3>
+            </div>
+            <p>A clean, semantic static travel blog showcasing destination storytelling, structured itinerary layouts, and responsive typography designed for effortless reading across mobile and desktop screens.</p>
+            <ul class="tags">
+              <li>HTML5</li><li>CSS3</li><li>Responsive Design</li>
+            </ul>
+            <div class="links">
+              <a href="#" class="link">Live Demo</a>
+              <a href="#" class="link">Source Code</a>
+            </div>
+          </article>
+        </div>
+        <p class="empty" id="emptyState" hidden>No projects in this category yet.</p>
+      </div>
+    </section>
+
+    <!-- ========== ABOUT ========== -->
+    <section class="section" id="about">
+      <div class="container">
+        <p class="tag mono reveal">02 / About</p>
+        <h2 class="reveal">About &amp; approach</h2>
+        <div class="about">
+          <div class="about__text reveal">
+            <p>I'm an emerging frontend developer with a strong foundation in modern web standards: semantic HTML5, scalable CSS3, and TypeScript. I care about interfaces that load quickly, read clearly, and work on every screen size.</p>
+            <p>That frontend focus is paired with practical backend and relational database knowledge in PHP and SQL Server, so I understand where the data on the page comes from and how it moves.</p>
+            <p>I'm always building. Each project is a chance to write cleaner code, organise styles more thoughtfully, and bridge visual design with real data workflows.</p>
+          </div>
+          <div class="about__cards">
+            <div class="card focus reveal">
+              <h3>Responsive Frontend Craft</h3>
+              <p>Mobile-first layouts, clean CSS architecture, and interactive JavaScript and TypeScript.</p>
+            </div>
+            <div class="card focus reveal">
+              <h3>Full-Stack Awareness</h3>
+              <p>Understanding how frontend interfaces connect with PHP backends and SQL Server databases.</p>
+            </div>
+            <div class="card focus reveal">
+              <h3>Freelance &amp; Team Ready</h3>
+              <p>Clear communication, iterative delivery, and close attention to usability.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== SKILLS ========== -->
+    <section class="section" id="skills">
+      <div class="container">
+        <p class="tag mono reveal">03 / Skills</p>
+        <h2 class="reveal">Technical skills</h2>
+        <!-- Toggle: shows or hides a level label on each skill -->
+<button type="button" class="switch reveal" id="levelSwitch" role="switch" aria-checked="false">
+  <span class="switch__track"><span class="switch__thumb"></span></span>
+  <span>Show proficiency</span>
+</button>
+
+<div class="skills" id="skillsWrap">
+  <div class="skill-group reveal">
+    <h3>Frontend</h3>
+    <ul class="tags">
+      <li data-level="Advanced">HTML5</li>
+      <li data-level="Intermediate">CSS3</li>
+      <li data-level="Beginner">JavaScript (ES6+)</li>
+      <li data-level="Beginner">TypeScript</li>
+      <li data-level="Intermediate">Responsive Web Design</li>
+    </ul>
+  </div>
+  <div class="skill-group reveal">
+    <h3>Backend &amp; Database</h3>
+    <ul class="tags">
+      <li data-level="Beginner">PHP</li>
+      <li data-level="Intermediate">SQL Server</li>
+          </ul>
+  </div>
+  <div class="skill-group reveal">
+    <h3>Tools &amp; Workflow</h3>
+    <ul class="tags">
+      <li data-level="Beginner">Git &amp; GitHub</li>
+      <li data-level="Intermediate">VS Code</li>
+      <li data-level="Intermediate">Browser DevTools</li>
+    </ul>
+  </div>
+</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== CONTACT ========== -->
+    <section class="section" id="contact">
+      <div class="container contact">
+        <div class="contact__intro reveal">
+          <p class="tag mono">04 / Contact</p>
+          <h2>Let's build something good.</h2>
+          <p><strong>Hiring managers:</strong> I'm looking for a junior frontend role where I can contribute from week one and keep learning from a strong team.</p>
+          <p><strong>Clients:</strong> Need a custom website or landing page? Tell me about your goals and timeline and I'll get back to you.</p>
+        </div>
+
+        <form class="card form reveal" id="contactForm" novalidate>
+          <div class="field">
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" autocomplete="name" required>
+            <small class="error" data-for="name"></small>
+          </div>
+          <div class="field">
+            <label for="type">Inquiry type</label>
+            <select id="type" name="type" required>
+              <option value="">Select one</option>
+              <option>Job Opportunity</option>
+              <option>Freelance Project</option>
+              <option>General Hello</option>
+            </select>
+            <small class="error" data-for="type"></small>
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" autocomplete="email" required>
+            <small class="error" data-for="email"></small>
+          </div>
+          <div class="field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" required></textarea>
+            <small class="error" data-for="message"></small>
+          </div>
+          <button type="submit" class="btn btn--primary">Send message</button>
+          <p class="form__success" id="formSuccess" role="status" hidden>Message sent. Thanks for reaching out, I'll reply soon.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>&copy; <span id="year"></span> S.O. Adekile. Built with HTML, CSS and JavaScript.</p>
+      <div class="social">
+        <a href="https://github.com/OlusolaScribe" aria-label="GitHub" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M12 .5A11.5 11.5 0 0 0 8.4 22.9c.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.7 1.3 3.4 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.300-1.300-5.300-5.700 0-1.300.5-2.300 1.200-3.100-.1-.3-.5-1.500.1-3.100 0 0 1-.3 3.200 1.200a11 11 0 0 1 5.800 0C17.100 5.700 18 6 18 6c.6 1.600.2 2.800.1 3.100.8.800 1.200 1.800 1.200 3.100 0 4.400-2.700 5.400-5.300 5.700.4.400.8 1.100.8 2.200v3.200c0 .3.2.7.8.6A11.500 11.500 0 0 0 12 .5z"/></svg>
+        </a>
+        <a href="https://linkedin.com/" aria-label="LinkedIn" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M20.400 20.400h-3.500v-5.600c0-1.300 0-3-1.800-3s-2.100 1.400-2.100 2.900v5.700H9.500V9h3.400v1.600c.5-.9 1.600-1.800 3.400-1.800 3.600 0 4.300 2.400 4.300 5.500v6.100zM5.300 7.400a2 2 0 1 1 0-4.100 2 2 0 0 1 0 4.100zM7.100 20.400H3.600V9h3.500v11.400z"/></svg>
+        </a>
+        <a href="https://x.com/AdekileOlusola" aria-label="X (Twitter)" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M18.200 2.300h3.300l-7.200 8.300 8.500 11.200h-6.700l-5.200-6.800-6 6.800H1.600l7.700-8.800L1.200 2.300h6.800l4.700 6.200 5.500-6.200zm-1.200 17.500h1.800L7 4.200H5.100L17 19.800z"/></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast (used by the Copy Email button) -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
