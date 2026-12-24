@@ -224,3 +224,61 @@ ul { list-style: none; margin: 0; padding: 0; }
   *, *::before, *::after { animation: none !important; transition: none !important; }
   .js .reveal { opacity: 1; transform: none; }
 }
+/* ---------- Contact call to action ---------- */
+.cta {
+  text-align: center;
+  padding: clamp(36px, 6vw, 72px) clamp(20px, 5vw, 56px);
+}
+
+.cta h2 {
+  margin-bottom: 16px;
+}
+
+.cta>p:not(.tag):not(.cta__note) {
+  max-width: 52ch;
+  margin-inline: auto;
+  font-size: 1.05rem;
+}
+
+.cta__buttons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 14px;
+  margin: 32px 0 24px;
+}
+
+.cta__buttons .btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.btn--whatsapp {
+  background: #25D366;
+  color: #06210F;
+}
+
+.btn--whatsapp:hover {
+  background: #1EBE5A;
+  color: #06210F;
+}
+
+.cta__note {
+  font-size: .82rem;
+  margin: 0;
+}
+
+.cta__copy {
+  background: none;
+  border: 0;
+  padding: 0;
+  font: inherit;
+  color: var(--accent);
+  cursor: pointer;
+  border-bottom: 1px solid transparent;
+}
+
+.cta__copy:hover {
+  border-color: var(--accent);
+}
