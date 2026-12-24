@@ -24,14 +24,16 @@ function showToast(message) {
 }
 
 /* ---------- Copy email ---------- */
-document.getElementById('copyEmail').addEventListener('click', async (e) => {
-  const email = e.currentTarget.dataset.email; // change in index.html
-  try {
-    await navigator.clipboard.writeText(email);
-    showToast('Email copied to clipboard');
-  } catch {
-    showToast('Copy failed. Email: ' + email);
-  }
+document.querySelectorAll('#copyEmail, #copyEmail2').forEach((btn) => {
+  btn.addEventListener('click', async () => {
+    const email = btn.dataset.email; // change in index.html
+    try {
+      await navigator.clipboard.writeText(email);
+      showToast('Email copied to clipboard');
+    } catch {
+      showToast('Copy failed. Email: ' + email);
+    }
+  });
 });
 
 /* ---------- Project filtering ---------- */
@@ -62,37 +64,6 @@ const observer = new IntersectionObserver((entries) => {
   });
 }, { threshold: 0.12 });
 document.querySelectorAll('.reveal').forEach((el) => observer.observe(el));
-
-/* ---------- Contact form validation (simulated submit) ---------- */
-const form = document.getElementById('contactForm');
-const success = document.getElementById('formSuccess');
-const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-
-function validateField(input) {
-  const value = input.value.trim();
-  let msg = '';
-  if (!value) msg = 'This field is required.';
-  else if (input.name === 'email' && !emailPattern.test(value)) msg = 'Enter a valid email address.';
-  else if (input.name === 'message' && value.length < 10) msg = 'Message should be at least 10 characters.';
-  input.closest('.field').classList.toggle('has-error', Boolean(msg));
-  form.querySelector(`.error[data-for="${input.name}"]`).textContent = msg;
-  return !msg;
-}
-
-form.querySelectorAll('input, select, textarea').forEach((input) => {
-  input.addEventListener('blur', () => validateField(input));
-  input.addEventListener('input', () => input.closest('.field').classList.contains('has-error') && validateField(input));
-});
-
-form.addEventListener('submit', (e) => {
-  e.preventDefault();
-  const valid = [...form.querySelectorAll('input, select, textarea')].map(validateField).every(Boolean);
-  if (!valid) { success.hidden = true; return; }
-  // TODO: replace with a real request (fetch to your backend, Formspree, etc.)
-  success.hidden = false;
-  form.reset();
-  showToast('Message sent');
-});
 
 /* ---------- Skill proficiency toggle ---------- */
 const levelSwitch = document.getElementById('levelSwitch');
